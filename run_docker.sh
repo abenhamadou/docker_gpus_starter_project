@@ -1,0 +1,11 @@
+docker run --gpus all -v ~/workspace/data:/data \
+       	-v ~/workspace/experiments:/experiments \
+	-v $(pwd):/app \
+	   --env="DISPLAY" \
+        --volume="/etc/group:/etc/group:ro" \
+        --volume="/etc/passwd:/etc/passwd:ro" \
+        --volume="/etc/shadow:/etc/shadow:ro" \
+        --volume="/etc/sudoers.d:/etc/sudoers.d:ro" \
+        --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" \
+	-p 5678:5678 \
+	-it --rm mydockerimage:latest bash

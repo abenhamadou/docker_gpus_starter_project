@@ -1,0 +1,10 @@
+python-pycg>=1.0.1
+
+numpy
+matplotlib
+
+ninja
+GitPython
+pyntcloud
+plyfile
+
